@@ -4,4 +4,18 @@
 
 # Technically True, Still Late
 
-A late excuse that is literally true. Run `python3 main.py`.
+A late excuse that is literally true. Earth carries all of
+us around the Sun at roughly 107,000 km/h, every minute of
+every commute. It just never seems to head toward the office.
+
+> Sorry I'm late — I was travelling at 107,000 km/h around the Sun the whole time, just not toward the office.
+
+## Run
+
+```sh
+python3 main.py
+```
+
+Writes the line to `$MAKEFUN_OUTPUT_DIR/line.txt` (default
+`/output`) and prints it. The line lives in `line.txt` and
+must stay a single line of at most 180 characters.
